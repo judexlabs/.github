@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" fill="none" role="img" aria-label="Judex Labs — Deterministic falsification and verification for the AI Agent era">
+  <title>Judex Labs</title>
+  <rect x="0.5" y="0.5" width="1199" height="299" rx="16" fill="#0F1013" stroke="#25272E" stroke-width="1"/>
+
+  <text x="44" y="30" fill="#7E8391" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="1.4">JUDEX LABS</text>
+  <text x="1156" y="30" fill="#7E8391" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="500" letter-spacing="1.2" text-anchor="end">EVIDENCE FIRST &#183; OPINION SECOND</text>
+  <line x1="36" y1="48" x2="1164" y2="48" stroke="#25272E" stroke-width="1"/>
+
+  <g>
+    <rect x="48" y="82" width="128" height="128" rx="20" fill="#15171C" stroke="#25272E" stroke-width="1"/>
+    <g transform="translate(64, 98) scale(0.96)">
+      <path d="M 50 10 A 40 40 0 1 1 10 50 H 30 A 20 20 0 0 0 50 70 Z" fill="#F3F2EE"/>
+      <path d="M 10.62 43 A 40 40 0 0 1 43 10.62 V 43 Z" fill="#EA5444"/>
+    </g>
+  </g>
+
+  <text x="212" y="138" fill="#F3F2EE" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-1.2">Judex Labs</text>
+  <text x="212" y="176" fill="#A0A3AD" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Deterministic falsification &amp; verification for the AI Agent era.</text>
+  <text x="212" y="206" fill="#7E8391" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400">Zero-telemetry local-first craft &#183; Open MIT &amp; Apache-2.0 protocols &#183; MCP-native</text>
+
+  <line x1="36" y1="244" x2="1164" y2="244" stroke="#25272E" stroke-width="1"/>
+  <text x="44" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#7E8391" letter-spacing="0.6">01 BEFORE CODE</tspan>
+    <tspan fill="#3B3F4A" dx="6">&#183;</tspan>
+    <tspan fill="#F3F2EE" font-weight="600" dx="6">Docket</tspan>
+  </text>
+  <text x="420" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#7E8391" letter-spacing="0.6">02 AT THE GATE</tspan>
+    <tspan fill="#3B3F4A" dx="6">&#183;</tspan>
+    <tspan fill="#F3F2EE" font-weight="600" dx="6">Remand</tspan>
+  </text>
+  <circle cx="800" cy="272.5" r="3.5" fill="#EA5444"/>
+  <text x="814" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+    <tspan fill="#7E8391" letter-spacing="0.6">03 IN THE BROWSER</tspan>
+    <tspan fill="#3B3F4A" dx="6">&#183;</tspan>
+    <tspan fill="#F3F2EE" font-weight="600" dx="6">Judex + MCP</tspan>
+  </text>
+</svg>
