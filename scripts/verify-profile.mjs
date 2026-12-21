@@ -51,9 +51,18 @@ const LEAK_DENYLIST = [
   ['judexlabs', '/', 'website'].join(''),
   ['judexlabs', '/', 'curia'].join(''),
   ['@judexlabs', '/', 'core'].join(''),
+  ['@judexlabs', '/', 'inquest-core'].join(''),
+  ['@judexlabs', '/', 'inquest-extension'].join(''),
   ['curia', '.', 'judexlabs.com'].join(''),
   ['id', '.', 'judexlabs.com'].join(''),
   ['normalize', 'Theme', 'Patch'].join(''),
+];
+
+const LEAK_REGEXES = [
+  {
+    label: ['judexlabs', 'inquest'].join('/'),
+    regex: new RegExp(['judexlabs', 'inquest'].join('\\/') + '(?![-a-z0-9])', 'i'),
+  },
 ];
 
 const errors = [];
@@ -191,6 +200,9 @@ for (const relPath of walkFiles(ROOT)) {
   const lower = text.toLowerCase();
   for (const needle of LEAK_DENYLIST) {
     check(!lower.includes(needle.toLowerCase()), `${relPath}: contains disallowed token "${needle}"`);
+  }
+  for (const { label, regex } of LEAK_REGEXES) {
+    check(!regex.test(text), `${relPath}: contains disallowed pattern "${label}"`);
   }
 }
 
