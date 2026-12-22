@@ -75,6 +75,38 @@ const LEAK_REGEXES = [
   },
 ];
 
+// Built dynamically so this verifier does not match itself.
+const STALE_COPY_DENYLIST = [
+  ['M1', 'spec', 'finalized'].join(' '),
+  ['Early', 'Incubation'].join(' '),
+  ['EARLY', 'INCUBATION'].join(' '),
+  ['早期', '孵化'].join(''),
+  ['IN', 'DEVELOPMENT'].join(' '),
+  ['10', 'tools'].join(' '),
+  ['10', 'MCP', 'Tools'].join(' '),
+  ['10', '个', '工具'].join(''),
+  ['14', 'W3C'].join(' '),
+  ['14', '条', '映射'].join(''),
+];
+
+const STALE_COPY_TARGETS = [
+  'profile/README.md',
+  'profile/README.zh-CN.md',
+  'profile/assets/stack-light.svg',
+  'profile/assets/stack-dark.svg',
+];
+
+const HERO_STAGE_LABELS = ['01 BEFORE CODE', '02 AT THE GATE', '03 IN THE BROWSER'];
+const STACK_FRESHNESS_TOKENS = [
+  'LIVE &#183; v0.1.0',
+  'PREVIEW &#183; v0.1.0',
+  '7 MCP Tools',
+  '35 Rules',
+  '5 MCP Tools',
+  '22 Rules',
+  '14 MCP Tools',
+];
+
 const errors = [];
 
 function check(condition, message) {
@@ -137,6 +169,17 @@ for (const relPath of SVG_FILES) {
   if (relPath.includes('hero-')) {
     check(trimmed.includes(J_ARC_PATH), `${relPath}: missing exact 06B J-arc path`);
     check(trimmed.includes(QUADRANT_PATH), `${relPath}: missing exact 06B vermilion quadrant path`);
+    for (const label of HERO_STAGE_LABELS) {
+      check(trimmed.includes(label), `${relPath}: missing stage label "${label}"`);
+    }
+    const circleCount = (trimmed.match(/<circle\b/g) ?? []).length;
+    check(circleCount === 3, `${relPath}: expected 3 stage indicator <circle> elements, found ${circleCount}`);
+  }
+
+  if (relPath.includes('stack-')) {
+    for (const token of STACK_FRESHNESS_TOKENS) {
+      check(trimmed.includes(token), `${relPath}: missing freshness token "${token}"`);
+    }
   }
 
   const tokens = relPath.includes('-light.') ? LIGHT_TOKENS : DARK_TOKENS;
@@ -173,7 +216,12 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
     'https://x.com/judexlabs',
     'https://github.com/orgs/judexlabs/discussions',
     'https://judexlabs.com',
+    'https://docket.judexlabs.com',
     'https://docs.judexlabs.com',
+    'https://github.com/judexlabs/docket',
+    'https://github.com/judexlabs/remand',
+    'https://github.com/judexlabs/inquest-mcp',
+    'https://github.com/judexlabs/docs',
   ]) {
     check(content.includes(url), `${relPath}: missing required link ${url}`);
   }
@@ -203,7 +251,21 @@ try {
   // Already reported above.
 }
 
-// 4. Leak-prevention denylist scan across all files except this script.
+// 4. Stale-copy regression check across profile READMEs and stack SVGs.
+for (const relPath of STALE_COPY_TARGETS) {
+  let text;
+  try {
+    text = readText(relPath);
+  } catch {
+    continue;
+  }
+  const lower = text.toLowerCase();
+  for (const needle of STALE_COPY_DENYLIST) {
+    check(!lower.includes(needle.toLowerCase()), `${relPath}: contains stale copy "${needle}"`);
+  }
+}
+
+// 5. Leak-prevention denylist scan across all files except this script.
 for (const relPath of walkFiles(ROOT)) {
   if (relPath === 'scripts/verify-profile.mjs') continue;
   const text = readText(relPath);

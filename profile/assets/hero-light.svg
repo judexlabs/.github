@@ -19,18 +19,20 @@
   <text x="212" y="206" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="400">Zero-telemetry local-first craft &#183; Open MIT &amp; Apache-2.0 protocols &#183; MCP-native</text>
 
   <line x1="36" y1="244" x2="1164" y2="244" stroke="#E3E2DD" stroke-width="1"/>
-  <text x="44" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+  <circle cx="48" cy="272.5" r="3.5" fill="#D93829"/>
+  <text x="62" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
     <tspan fill="#696E7B" letter-spacing="0.6">01 BEFORE CODE</tspan>
     <tspan fill="#C9C7BF" dx="6">&#183;</tspan>
     <tspan fill="#14151A" font-weight="600" dx="6">Docket</tspan>
   </text>
-  <text x="420" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+  <circle cx="420" cy="272.5" r="3.5" fill="none" stroke="#D93829" stroke-width="1.5"/>
+  <text x="434" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
     <tspan fill="#696E7B" letter-spacing="0.6">02 AT THE GATE</tspan>
     <tspan fill="#C9C7BF" dx="6">&#183;</tspan>
     <tspan fill="#14151A" font-weight="600" dx="6">Remand</tspan>
   </text>
-  <circle cx="800" cy="272.5" r="3.5" fill="#D93829"/>
-  <text x="814" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
+  <circle cx="792" cy="272.5" r="3.5" fill="#D93829"/>
+  <text x="806" y="277" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5">
     <tspan fill="#696E7B" letter-spacing="0.6">03 IN THE BROWSER</tspan>
     <tspan fill="#C9C7BF" dx="6">&#183;</tspan>
     <tspan fill="#14151A" font-weight="600" dx="6">Inquest + MCP</tspan>

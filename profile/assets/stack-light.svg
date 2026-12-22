@@ -8,15 +8,16 @@
 
   <g>
     <rect x="36.5" y="70.5" width="345" height="207" rx="12" fill="#F3F1EC" stroke="#E3E2DD" stroke-width="1"/>
-    <text x="56" y="100" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">01 &#183; BEFORE CODE</text>
-    <rect x="242" y="85" width="120" height="22" rx="11" fill="#F8EFE2" stroke="#E5CCA8" stroke-width="1"/>
-    <text x="302" y="99.5" fill="#8A4F00" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">IN DEVELOPMENT</text>
+    <rect x="48" y="70" width="322" height="2.5" rx="1.25" fill="#D93829"/>
+    <text x="56" y="100" fill="#D93829" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">01 &#183; BEFORE CODE</text>
+    <rect x="246" y="85" width="116" height="22" rx="11" fill="#E9F5EE" stroke="#B9E0CB" stroke-width="1"/>
+    <text x="304" y="99.5" fill="#126B41" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">LIVE &#183; v0.1.0</text>
     <text x="56" y="140" fill="#14151A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">Docket</text>
     <text x="56" y="168" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Open evidence docket for ideas.</text>
     <text x="56" y="190" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Falsify before burning 99% tokens.</text>
     <line x1="56" y1="212" x2="362" y2="212" stroke="#E3E2DD" stroke-width="1"/>
     <text x="56" y="236" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Exhibits &#183; Kill Criteria &#183; Kill Log</text>
-    <text x="56" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Web &#183; CLI &#183; MCP  |  Apache-2.0</text>
+    <text x="56" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Web &#183; CLI &#183; 7 MCP Tools  |  Apache-2.0</text>
   </g>
 
   <g>
@@ -27,14 +28,14 @@
   <g>
     <rect x="427.5" y="70.5" width="345" height="207" rx="12" fill="#F3F1EC" stroke="#E3E2DD" stroke-width="1"/>
     <text x="447" y="100" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">02 &#183; AT THE GATE</text>
-    <rect x="621" y="85" width="132" height="22" rx="11" fill="#ECEAE4" stroke="#D8D5CD" stroke-width="1"/>
-    <text x="687" y="99.5" fill="#4F5360" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">EARLY INCUBATION</text>
+    <rect x="619" y="85" width="134" height="22" rx="11" fill="#F8EFE2" stroke="#E5CCA8" stroke-width="1"/>
+    <text x="686" y="99.5" fill="#8A4F00" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">PREVIEW &#183; v0.1.0</text>
     <text x="447" y="140" fill="#14151A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">Remand</text>
     <text x="447" y="168" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">The Agent-First Verification Gate.</text>
-    <text x="447" y="190" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Catch failures before shipping.</text>
+    <text x="447" y="190" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Receipts, ratchets &amp; zero waivers.</text>
     <line x1="447" y1="212" x2="753" y2="212" stroke="#E3E2DD" stroke-width="1"/>
-    <text x="447" y="236" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Agent-first verification boundary</text>
-    <text x="447" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Open Source  |  MIT</text>
+    <text x="447" y="236" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">35 Rules &#183; 4 Stacks &#183; remand-lint</text>
+    <text x="447" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Rust CLI &#183; 5 MCP Tools  |  MIT</text>
   </g>
 
   <g>
@@ -46,16 +47,16 @@
     <rect x="818.5" y="70.5" width="345" height="207" rx="12" fill="#F3F1EC" stroke="#E3E2DD" stroke-width="1"/>
     <rect x="830" y="70" width="322" height="2.5" rx="1.25" fill="#D93829"/>
     <text x="838" y="100" fill="#D93829" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="0.6">03 &#183; IN THE BROWSER</text>
-    <rect x="1030" y="85" width="114" height="22" rx="11" fill="#E9F5EE" stroke="#B9E0CB" stroke-width="1"/>
-    <text x="1087" y="99.5" fill="#126B41" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">v0.1.0 ON NPM</text>
+    <rect x="1028" y="85" width="116" height="22" rx="11" fill="#E9F5EE" stroke="#B9E0CB" stroke-width="1"/>
+    <text x="1086" y="99.5" fill="#126B41" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.4" text-anchor="middle">LIVE &#183; v0.1.0</text>
     <text x="838" y="140" fill="#14151A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-0.5">Inquest + MCP</text>
     <text x="838" y="168" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">Deterministic live-DOM UI judge.</text>
-    <text x="838" y="190" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">0 tokens &#183; &lt;20ms &#183; 127.0.0.1 loopback.</text>
+    <text x="838" y="190" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="400">0 tokens &#183; &lt;20ms &#183; 127.0.0.1 bridge.</text>
     <line x1="838" y1="212" x2="1144" y2="212" stroke="#E3E2DD" stroke-width="1"/>
-    <text x="838" y="236" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">14 W3C/WCAG Rules &#183; Probe &#183; Theme</text>
-    <text x="838" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Chrome MV3 &#183; 10 MCP Tools  |  MIT</text>
+    <text x="838" y="236" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">22 Rules &#183; DesignSpec &#183; Probe &#183; Theme</text>
+    <text x="838" y="256" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Chrome MV3 &#183; 14 MCP Tools  |  MIT</text>
   </g>
 
   <line x1="36" y1="298" x2="1164" y2="298" stroke="#E3E2DD" stroke-width="1"/>
-  <text x="600" y="323" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="middle">Deterministic checks catch defects in milliseconds before probabilistic LLM calls.</text>
+  <text x="600" y="323" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" text-anchor="middle">Falsify ideas with exhibits, gate code with receipts, audit live DOMs in milliseconds.</text>
 </svg>
