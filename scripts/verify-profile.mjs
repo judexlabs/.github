@@ -61,7 +61,17 @@ const LEAK_DENYLIST = [
 const LEAK_REGEXES = [
   {
     label: ['judexlabs', 'inquest'].join('/'),
-    regex: new RegExp(['judexlabs', 'inquest'].join('\\/') + '(?![-a-z0-9])', 'i'),
+    regex: new RegExp(
+      '(?<!@)' + ['judexlabs', 'inquest'].join('\\/') + '(?!-mcp(?![-a-z0-9]))',
+      'i',
+    ),
+  },
+  {
+    label: ['@judexlabs', 'inquest'].join('/'),
+    regex: new RegExp(
+      ['@judexlabs', 'inquest'].join('\\/') + '(?!-(?:mcp|protocol)(?![-a-z0-9]))',
+      'i',
+    ),
   },
 ];
 

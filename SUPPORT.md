@@ -13,4 +13,4 @@ Need help with a Judex Labs project? Use the channel that matches your request:
 | General support | [support@judexlabs.com](mailto:support@judexlabs.com) |
 | Privacy inquiries | [privacy@judexlabs.com](mailto:privacy@judexlabs.com) |
 
-When opening an issue or discussion, include the package/extension version, OS/Node/Chrome version, and minimal reproduction steps. Never attach pairing tokens (`~/.judex/mcp-bridge.json`), API keys, or private credentials.
+When opening an issue or discussion, include the package/extension version, OS/Node/Chrome version, and minimal reproduction steps. Never attach pairing tokens (`~/.inquest/mcp-bridge.json`), API keys, or private credentials.

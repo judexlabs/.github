@@ -15,11 +15,11 @@ Include affected repository/version, reproduction steps, and impact assessment. 
 
 ## Local Pairing & Credential Hygiene
 
-- Never commit, paste, log, or attach `~/.judex/mcp-bridge.json`, pairing tokens, API keys, `.env` files, or bearer credentials in issues, discussions, or pull requests.
+- Never commit, paste, log, or attach `~/.inquest/mcp-bridge.json`, pairing tokens, API keys, `.env` files, or bearer credentials in issues, discussions, or pull requests.
 - If a local pairing token is ever exposed or you switch browsers/profiles, click **Unpair** in the extension or reset pairing locally with:
 
 ```bash
-npx -y @judexlabs/browser-extension-mcp --reset-pairing
+npx -y @judexlabs/inquest-mcp --reset-pairing
 ```
 
 ## Supported Versions
