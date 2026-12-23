@@ -96,16 +96,21 @@ const STALE_COPY_TARGETS = [
   'profile/assets/stack-dark.svg',
 ];
 
-const HERO_STAGE_LABELS = ['01 BEFORE CODE', '02 AT THE GATE', '03 IN THE BROWSER'];
-const STACK_FRESHNESS_TOKENS = [
-  'LIVE &#183; v0.1.0',
-  'PREVIEW &#183; v0.1.0',
-  '7 MCP Tools',
-  '35 Rules',
-  '5 MCP Tools',
-  '22 Rules',
-  '14 MCP Tools',
+const STACK_ARCHITECTURE_TOKENS = [
+  'VERIFICATION ARCHITECTURE',
+  'DEVELOPERS &amp; AI CODING AGENTS',
+  '01 &#183; BEFORE CODE',
+  '02 &#183; AT THE GATE',
+  '03 &#183; IN THE BROWSER',
+  'SHARED OPEN FOUNDATION',
+  'Docket',
+  'Remand',
+  'Inquest + MCP',
+  '<animateMotion',
+  'prefers-reduced-motion',
 ];
+
+const MAX_README_LINES = 60;
 
 const errors = [];
 
@@ -166,19 +171,32 @@ for (const relPath of SVG_FILES) {
     check(!rule.regex.test(target), `${relPath}: contains forbidden ${rule.label}`);
   }
 
+  check(trimmed.includes('prefers-reduced-motion'), `${relPath}: missing prefers-reduced-motion media query`);
+  check(trimmed.includes('.motion-only'), `${relPath}: missing .motion-only reduced-motion class`);
+  for (const match of trimmed.matchAll(/<(?!\/)([a-zA-Z][\w:-]*)\b([^>]*?)(\/?)>/g)) {
+    const [, tagName, attrs, selfClosing] = match;
+    if (selfClosing === '/') continue;
+    const endIdx = trimmed.indexOf(`</${tagName}>`, match.index + match[0].length);
+    if (endIdx === -1) continue;
+    const inner = trimmed.slice(match.index + match[0].length, endIdx);
+    if (/<animateMotion\b/i.test(inner)) {
+      const hasNonZeroCenter = /\b(?:cx|cy)=["'](?!0(?:\.0+)?["'])[^"']+["']/i.test(attrs);
+      check(
+        !hasNonZeroCenter,
+        `${relPath}: <animateMotion> element <${tagName}> must sit at local origin (cx/cy 0 or omitted)`,
+      );
+    }
+  }
+
   if (relPath.includes('hero-')) {
     check(trimmed.includes(J_ARC_PATH), `${relPath}: missing exact 06B J-arc path`);
     check(trimmed.includes(QUADRANT_PATH), `${relPath}: missing exact 06B vermilion quadrant path`);
-    for (const label of HERO_STAGE_LABELS) {
-      check(trimmed.includes(label), `${relPath}: missing stage label "${label}"`);
-    }
-    const circleCount = (trimmed.match(/<circle\b/g) ?? []).length;
-    check(circleCount === 3, `${relPath}: expected 3 stage indicator <circle> elements, found ${circleCount}`);
+    check(trimmed.includes('<animate'), `${relPath}: missing SMIL <animate> element`);
   }
 
   if (relPath.includes('stack-')) {
-    for (const token of STACK_FRESHNESS_TOKENS) {
-      check(trimmed.includes(token), `${relPath}: missing freshness token "${token}"`);
+    for (const token of STACK_ARCHITECTURE_TOKENS) {
+      check(trimmed.includes(token), `${relPath}: missing architecture token "${token}"`);
     }
   }
 
@@ -198,6 +216,11 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
   }
 
   check(content.includes('<picture>'), `${relPath}: missing <picture> element`);
+  const lineCount = content.trimEnd().split('\n').length;
+  check(
+    lineCount <= MAX_README_LINES,
+    `${relPath}: expected concise profile README (<= ${MAX_README_LINES} lines), found ${lineCount}`,
+  );
   check(
     content.includes('(prefers-color-scheme: dark)') &&
       content.includes('(prefers-color-scheme: light)'),
