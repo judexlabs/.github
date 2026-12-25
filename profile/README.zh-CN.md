@@ -2,13 +2,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" />
-    <img alt="Judex Labs — 面向 AI Agent 时代的确定性证伪与验证基础设施" src="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" width="100%" />
+    <img alt="Judex Labs — AI 时代的质量与品味基础设施" src="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" width="100%" />
   </picture>
 </a>
 
 <p align="center">
   <a href="https://github.com/judexlabs">English</a> &#183;
   <strong>简体中文</strong> &#183;
+  <a href="https://github.com/judexlabs/.github/blob/release/CHARTER.zh-CN.md">组织宪章</a> &#183;
   <a href="https://judexlabs.com">官网</a> &#183;
   <a href="https://docket.judexlabs.com">Docket</a> &#183;
   <a href="https://judexlabs.com/zh-cn/docs">中文文档</a> &#183;
@@ -18,11 +19,11 @@
 
 ## 组织宗旨
 
-AI Coding Agent 把生成创意、代码与界面的成本压缩到了地板，**未经验证的产出**由此成为真正的瓶颈。**Judex Labs** 打造确定性证伪、验证门禁与浏览器实景 DOM 审计工具，帮助开发者与 Coding Agent 在消耗 Token 或交付给用户之前，先用可复核的硬证据暴露错误假设与真实缺陷。
+AI 把生成创意、代码与界面的成本压到了地板，却天然把产出拉向**均值平庸（Slop）**。**Judex Labs** 打造 **AI 时代的质量与品味基础设施**——把大师级的标准、品味与工程纪律编码进可执行系统，帮助严肃的独立建造者与精干团队借助 AI 一次性交付经得起世界检验的作品。
 
-- **确定性先于概率判断** — 在请大模型给出主观意见之前，先用 0 Token、基于规范的检查在毫秒级拦截硬伤。
-- **立足真实运行环境** — 直接审查真实的 `localhost` 标签页、实时状态与可署名外部证物，而非脱离上下文的臆测。
-- **开放协议与零追踪隐私** — 采用 MIT / Apache-2.0 开放协议与本地回环 MCP 桥接，在本地优先工作流中保持零 Judex Labs 追踪遥测。
+- **确定性硬证据筑底** — 凡是能靠规范、真实环境、AST 与哈希在毫秒级零 Token 判明的硬伤，绝不交给大模型猜测。
+- **锚定证据的对抗式评审** — 高阶产品、审美与语义判断必须站在硬证据之上，拒绝“好好先生”式夸夸，给出可执行纠偏。
+- **人类品味主权与诚实伦理** — 基础设施守底线、露盲区，绝不搞算法审美独裁；坚持开放标准、诚实定价（零边际成本本地能力绝不收伪月租）与零追踪隐私。
 
 ## 验证架构
 

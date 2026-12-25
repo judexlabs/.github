@@ -2,13 +2,14 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" />
-    <img alt="Judex Labs — Deterministic falsification and verification for the AI Agent era" src="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" width="100%" />
+    <img alt="Judex Labs — Quality and taste infrastructure for the AI era" src="https://raw.githubusercontent.com/judexlabs/.github/release/profile/assets/hero-light.svg" width="100%" />
   </picture>
 </a>
 
 <p align="center">
   <strong>English</strong> &#183;
   <a href="https://github.com/judexlabs/.github/blob/release/profile/README.zh-CN.md">简体中文</a> &#183;
+  <a href="https://github.com/judexlabs/.github/blob/release/CHARTER.md">Charter</a> &#183;
   <a href="https://judexlabs.com">Website</a> &#183;
   <a href="https://docket.judexlabs.com">Docket</a> &#183;
   <a href="https://judexlabs.com/docs">Docs</a> &#183;
@@ -18,11 +19,11 @@
 
 ## Mission
 
-AI coding agents collapsed the cost of generating ideas, code, and interfaces — making **unverified output** the real bottleneck. **Judex Labs** builds deterministic falsification, verification gating, and live-DOM inspection tools so teams catch flawed assumptions and real defects with hard evidence before burning tokens or shipping to users.
+AI collapsed the cost of generating ideas, code, and interfaces — while naturally pulling outputs toward **mean-reversion slop**. **Judex Labs** builds **quality and taste infrastructure for the AI era**: codifying master-craft standards and engineering rigor into executable systems so serious independent builders and lean teams ship extraordinary work on the first pass.
 
-- **Deterministic before probabilistic** — Run zero-token, spec-backed checks in milliseconds before asking an LLM for opinion.
-- **Grounded in real environments** — Inspect real `localhost` tabs, live state, and attributed external exhibits instead of synthetic guesses.
-- **Open protocols, zero-tracking privacy** — MIT and Apache-2.0 protocols, loopback MCP bridges, and local-first workflows with zero Judex Labs tracking telemetry.
+- **Deterministic hard evidence first** — Catch objective defects in milliseconds at zero tokens via specs, real environments, ASTs, and hashes before asking an LLM to guess.
+- **Evidence-anchored adversarial critique** — Higher-order product, aesthetic, and semantic review stands on hard evidence, rejecting empty flattery in favor of actionable fixes.
+- **Human taste sovereignty & honest ethics** — Infrastructure guards the floor without algorithmic dictatorship; open standards, cost-honest pricing (zero local pseudo-rent), and zero surveillance.
 
 ## Verification Architecture
 
