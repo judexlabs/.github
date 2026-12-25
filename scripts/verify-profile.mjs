@@ -48,7 +48,6 @@ const LEAK_DENYLIST = [
   ['/', 'Users', '/'].join(''),
   ['/', 'home', '/'].join(''),
   ['judexlabs', '/', 'judex'].join(''),
-  ['judexlabs', '/', 'website'].join(''),
   ['judexlabs', '/', 'curia'].join(''),
   ['@judexlabs', '/', 'core'].join(''),
   ['@judexlabs', '/', 'inquest-core'].join(''),
@@ -239,12 +238,12 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
     'https://x.com/judexlabs',
     'https://github.com/orgs/judexlabs/discussions',
     'https://judexlabs.com',
+    'https://judexlabs.com/llms.txt',
     'https://docket.judexlabs.com',
-    'https://docs.judexlabs.com',
     'https://github.com/judexlabs/docket',
     'https://github.com/judexlabs/remand',
     'https://github.com/judexlabs/inquest-mcp',
-    'https://github.com/judexlabs/docs',
+    'https://github.com/judexlabs/website',
   ]) {
     check(content.includes(url), `${relPath}: missing required link ${url}`);
   }
@@ -252,6 +251,10 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
 
 try {
   const en = readText('profile/README.md');
+  check(
+    en.includes('https://judexlabs.com/docs'),
+    'profile/README.md: missing link to English docs',
+  );
   check(
     en.includes('https://github.com/judexlabs/.github/blob/release/profile/README.zh-CN.md'),
     'profile/README.md: missing link to Chinese profile README',
@@ -267,7 +270,7 @@ try {
     'profile/README.zh-CN.md: missing return link to English org home',
   );
   check(
-    zh.includes('https://docs.judexlabs.com/zh-cn'),
+    zh.includes('https://judexlabs.com/zh-cn/docs'),
     'profile/README.zh-CN.md: missing link to Chinese docs',
   );
 } catch {

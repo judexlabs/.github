@@ -11,7 +11,7 @@
   <a href="https://github.com/judexlabs/.github/blob/release/profile/README.zh-CN.md">简体中文</a> &#183;
   <a href="https://judexlabs.com">Website</a> &#183;
   <a href="https://docket.judexlabs.com">Docket</a> &#183;
-  <a href="https://docs.judexlabs.com">Docs</a> &#183;
+  <a href="https://judexlabs.com/docs">Docs</a> &#183;
   <a href="https://github.com/orgs/judexlabs/discussions">Discussions</a> &#183;
   <a href="https://x.com/judexlabs">X (@judexlabs)</a>
 </p>
@@ -37,7 +37,7 @@ AI coding agents collapsed the cost of generating ideas, code, and interfaces �
 | `01 · Before Code` | [`docket`](https://github.com/judexlabs/docket) | Evidence docket for falsifying ideas with attributed exhibits, kill criteria, and a public Kill Log. | [docket.judexlabs.com](https://docket.judexlabs.com) · [Repo](https://github.com/judexlabs/docket) |
 | `02 · At the Gate` | [`remand`](https://github.com/judexlabs/remand) | Agent-first verification gate wrapping native linters, formatters, and tests with receipts and ratchets. | [Repo](https://github.com/judexlabs/remand) |
 | `03 · In the Browser` | [**Inquest** (`inquest-mcp`)](https://github.com/judexlabs/inquest-mcp) | Loopback `127.0.0.1` MCP server and Chrome audit workflow for zero-token live-DOM verification. | [Install](https://github.com/judexlabs/inquest-mcp/blob/release/INSTALL.md) · [Website](https://judexlabs.com) |
-| `Foundation` | [`docs`](https://github.com/judexlabs/docs) | Bilingual documentation portal, rule specs, MCP guides, and agent-ready `/llms.txt`. | [Docs](https://docs.judexlabs.com) · [`llms.txt`](https://docs.judexlabs.com/llms.txt) · [Repo](https://github.com/judexlabs/docs) |
+| `Foundation` | [`website`](https://github.com/judexlabs/website) | Unified site, bilingual documentation portal, rule specs, MCP guides, and agent-ready `/llms.txt`. | [Docs](https://judexlabs.com/docs) · [`llms.txt`](https://judexlabs.com/llms.txt) · [Repo](https://github.com/judexlabs/website) |
 
 ---
 
