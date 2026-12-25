@@ -4,6 +4,8 @@
 
 ## Repository Scope
 
+- `CHARTER.md` / `CHARTER.zh-CN.md` — Public bilingual organization charter (mission, goals, methodology, and non-negotiable red lines).
+- `brand/` — Official `06B` Meridian Split Brand Kit (5 vector SVG masters, 5 PNG exports, and `brand/README.md`).
 - `profile/README.md` — English organization homepage rendered at `https://github.com/judexlabs`.
 - `profile/README.zh-CN.md` — Simplified Chinese mirror.
 - `profile/assets/` — Dual-theme (`light` / `dark`) pure-vector SVGs (`hero-*.svg`, `stack-*.svg`).

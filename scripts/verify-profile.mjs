@@ -14,6 +14,19 @@ const REQUIRED_FILES = [
   'SUPPORT.md',
   'CONTRIBUTING.md',
   'CODE_OF_CONDUCT.md',
+  'CHARTER.md',
+  'CHARTER.zh-CN.md',
+  'brand/README.md',
+  'brand/judex-mark-light.svg',
+  'brand/judex-mark-dark.svg',
+  'brand/judex-mark-mono.svg',
+  'brand/judex-favicon.svg',
+  'brand/judex-app-icon.svg',
+  'brand/exports/judex-mark-light-1024.png',
+  'brand/exports/judex-mark-dark-1024.png',
+  'brand/exports/judex-app-icon-512.png',
+  'brand/exports/judex-avatar-light-512.png',
+  'brand/exports/judex-avatar-dark-512.png',
   'profile/README.md',
   'profile/README.zh-CN.md',
   'profile/assets/hero-light.svg',
@@ -28,6 +41,24 @@ const SVG_FILES = [
   'profile/assets/stack-light.svg',
   'profile/assets/stack-dark.svg',
 ];
+
+const BRAND_SVG_FILES = [
+  'brand/judex-mark-light.svg',
+  'brand/judex-mark-dark.svg',
+  'brand/judex-mark-mono.svg',
+  'brand/judex-favicon.svg',
+  'brand/judex-app-icon.svg',
+];
+
+const BRAND_PNG_SPECS = [
+  { path: 'brand/exports/judex-mark-light-1024.png', size: 1024 },
+  { path: 'brand/exports/judex-mark-dark-1024.png', size: 1024 },
+  { path: 'brand/exports/judex-app-icon-512.png', size: 512 },
+  { path: 'brand/exports/judex-avatar-light-512.png', size: 512 },
+  { path: 'brand/exports/judex-avatar-dark-512.png', size: 512 },
+];
+
+const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 
 const J_ARC_PATH = 'M 50 10 A 40 40 0 1 1 10 50 H 30 A 20 20 0 0 0 50 70 Z';
 const QUADRANT_PATH = 'M 10.62 43 A 40 40 0 0 1 43 10.62 V 43 Z';
@@ -205,6 +236,76 @@ for (const relPath of SVG_FILES) {
   }
 }
 
+// 2b. Validate Brand Kit vector masters, PNG exports, charter links, and brand/README.md links.
+for (const relPath of BRAND_SVG_FILES) {
+  let content;
+  try {
+    content = readText(relPath);
+  } catch {
+    continue;
+  }
+  const trimmed = content.trim();
+  check(trimmed.startsWith('<svg'), `${relPath}: must start with <svg`);
+  check(trimmed.endsWith('</svg>'), `${relPath}: must end with </svg>`);
+  check(trimmed.includes('xmlns="http://www.w3.org/2000/svg"'), `${relPath}: missing xmlns`);
+  check(/\bviewBox="[^"]+"/.test(trimmed), `${relPath}: missing viewBox`);
+
+  const withoutXmlns = trimmed.replaceAll('xmlns="http://www.w3.org/2000/svg"', '');
+  for (const rule of FORBIDDEN_SVG_PATTERNS) {
+    const target = rule.label === 'external URL' ? withoutXmlns : trimmed;
+    check(!rule.regex.test(target), `${relPath}: contains forbidden ${rule.label}`);
+  }
+
+  check(trimmed.includes(J_ARC_PATH), `${relPath}: missing exact 06B J-arc path`);
+  check(trimmed.includes(QUADRANT_PATH), `${relPath}: missing exact 06B vermilion quadrant path`);
+}
+
+for (const { path: relPath, size } of BRAND_PNG_SPECS) {
+  let buf;
+  try {
+    buf = readFileSync(join(ROOT, relPath));
+  } catch {
+    continue;
+  }
+  const hasSig = PNG_SIGNATURE.every((byte, idx) => buf[idx] === byte);
+  check(hasSig, `${relPath}: invalid PNG signature`);
+  if (hasSig && buf.length >= 24) {
+    check(buf.subarray(12, 16).toString('ascii') === 'IHDR', `${relPath}: missing PNG IHDR chunk`);
+    check(buf.readUInt32BE(16) === size, `${relPath}: expected width ${size}, got ${buf.readUInt32BE(16)}`);
+    check(buf.readUInt32BE(20) === size, `${relPath}: expected height ${size}, got ${buf.readUInt32BE(20)}`);
+  }
+}
+
+try {
+  const charterEn = readText('CHARTER.md');
+  check(charterEn.includes('./CHARTER.zh-CN.md'), 'CHARTER.md: missing link to ./CHARTER.zh-CN.md');
+} catch {
+  // Already reported above.
+}
+
+try {
+  const charterZh = readText('CHARTER.zh-CN.md');
+  check(charterZh.includes('./CHARTER.md'), 'CHARTER.zh-CN.md: missing link to ./CHARTER.md');
+} catch {
+  // Already reported above.
+}
+
+try {
+  const brandReadme = readText('brand/README.md');
+  const brandLinks = [...brandReadme.matchAll(/\]\((\.\/[^)]+)\)/g)].map((match) => match[1]);
+  check(brandLinks.length >= 10, `brand/README.md: expected >= 10 relative asset links, found ${brandLinks.length}`);
+  for (const relLink of brandLinks) {
+    const targetPath = join(ROOT, 'brand', relLink.slice(2));
+    try {
+      check(statSync(targetPath).isFile(), `brand/README.md: broken link ${relLink}`);
+    } catch {
+      errors.push(`brand/README.md: broken link ${relLink}`);
+    }
+  }
+} catch {
+  // Already reported above.
+}
+
 // 3. Validate bilingual profile READMEs.
 for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
   let content;
@@ -291,9 +392,10 @@ for (const relPath of STALE_COPY_TARGETS) {
   }
 }
 
-// 5. Leak-prevention denylist scan across all files except this script.
+// 5. Leak-prevention denylist scan across all text files except this script.
 for (const relPath of walkFiles(ROOT)) {
   if (relPath === 'scripts/verify-profile.mjs') continue;
+  if (relPath.endsWith('.png')) continue;
   const text = readText(relPath);
   const lower = text.toLowerCase();
   for (const needle of LEAK_DENYLIST) {
@@ -313,5 +415,5 @@ if (errors.length > 0) {
 }
 
 console.log(
-  `verify-profile PASSED: ${REQUIRED_FILES.length} required files, ${SVG_FILES.length} SVGs, bilingual READMEs, and leak scan clean.`,
+  `verify-profile PASSED: ${REQUIRED_FILES.length} required files, ${SVG_FILES.length} profile SVGs, ${BRAND_SVG_FILES.length} brand SVGs, ${BRAND_PNG_SPECS.length} brand PNGs, bilingual files, and leak scan clean.`,
 );
