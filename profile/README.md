@@ -12,6 +12,7 @@
   <a href="https://github.com/judexlabs/.github/blob/release/CHARTER.md">Charter</a> &#183;
   <a href="https://judexlabs.com">Website</a> &#183;
   <a href="https://docket.judexlabs.com">Docket</a> &#183;
+  <a href="https://assize.judexlabs.com">Assize</a> &#183;
   <a href="https://rubric.judexlabs.com">Rubric</a> &#183;
   <a href="https://judexlabs.com/docs">Docs</a> &#183;
   <a href="https://github.com/orgs/judexlabs/discussions">Discussions</a> &#183;
@@ -39,6 +40,7 @@ AI collapsed the cost of generating ideas, code, and interfaces — while natura
 | `01 · Before Code` | [`docket`](https://github.com/judexlabs/docket) | Evidence docket for falsifying ideas with attributed exhibits, kill criteria, and a public Kill Log. | [docket.judexlabs.com](https://docket.judexlabs.com) · [Repo](https://github.com/judexlabs/docket) |
 | `02 · At the Gate` | [`remand`](https://github.com/judexlabs/remand) | Standalone agent-first static lint, format, and integrity gate with managed tools, guards, and ratchets. | [Repo](https://github.com/judexlabs/remand) |
 | `03 · In the Browser` | [**Inquest**](https://github.com/judexlabs/inquest) | Live-DOM audit extension hub, open MIT `127.0.0.1` MCP server (16 tools) & multi-harness plugin. | [Install](https://github.com/judexlabs/inquest/blob/release/INSTALL.md) · [Website](https://judexlabs.com/inquest) |
+| `04 · Continuous Evals` | [`assize`](https://github.com/judexlabs/assize) | Controlled `(Driver × SUT)` ablation eval engine for Agents, Skills, MCP servers, CLIs, and SDKs. | [assize.judexlabs.com](https://assize.judexlabs.com) · [Repo](https://github.com/judexlabs/assize) |
 | `SVG & Motion` | [`miter`](https://github.com/judexlabs/miter) | Precision SVG & motion linter, Chrome `getBBox()` geometry inspector, safe autofixer, and MCP server. | [Install](https://github.com/judexlabs/miter/blob/release/INSTALL.md) · [Repo](https://github.com/judexlabs/miter) |
 | `UI Registry` | [`rubric`](https://github.com/judexlabs/rubric) | Standalone React 19 UI registry (`@rubric`) on Base UI, Motion, Tailwind CSS v4, and OKLCH tokens. | [rubric.judexlabs.com](https://rubric.judexlabs.com) · [Repo](https://github.com/judexlabs/rubric) |
 | `Foundation` | [`website`](https://github.com/judexlabs/website) | Unified site, bilingual documentation portal, rule specs, MCP guides, and agent-ready `/llms.txt`. | [Docs](https://judexlabs.com/docs) · [`llms.txt`](https://judexlabs.com/llms.txt) · [Repo](https://github.com/judexlabs/website) |
