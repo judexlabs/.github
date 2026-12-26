@@ -19,7 +19,7 @@ Thank you for contributing to Judex Labs open-source projects.
 
 Contributions are accepted under the target repository's license (inbound = outbound). Review the repository-level `LICENSE` and `NOTICE` before submitting:
 
-- `inquest-mcp` and `remand` — MIT
+- `inquest` (protocol, MCP server, and agent plugin) and `remand` — MIT
 - `docket` — Apache-2.0 (code) / CC BY-SA 4.0 (case exports)
 - `docs` — CC BY 4.0 (prose) / MIT (code snippets & tooling)
 - `.github` — MIT (templates & verification scripts)

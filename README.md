@@ -50,7 +50,7 @@ node scripts/verify-profile.mjs
   <a href="https://judexlabs.com">judexlabs.com</a> &#183;
   <a href="https://github.com/judexlabs/docket">docket</a> &#183;
   <a href="https://github.com/judexlabs/remand">remand</a> &#183;
-  <a href="https://github.com/judexlabs/inquest-mcp">inquest-mcp</a> &#183;
+  <a href="https://github.com/judexlabs/inquest">inquest</a> &#183;
   <a href="https://github.com/judexlabs/rubric">rubric</a> &#183;
   <a href="https://github.com/judexlabs/website">website</a>
 </p>

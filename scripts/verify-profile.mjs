@@ -90,11 +90,12 @@ const LEAK_DENYLIST = [
 
 const LEAK_REGEXES = [
   {
-    label: ['judexlabs', 'inquest'].join('/'),
-    regex: new RegExp(
-      '(?<!@)' + ['judexlabs', 'inquest'].join('\\/') + '(?!-mcp(?![-a-z0-9]))',
-      'i',
-    ),
+    label: ['judexlabs', 'inquest-private'].join('/'),
+    regex: new RegExp(['judexlabs', 'inquest-private'].join('\\/'), 'i'),
+  },
+  {
+    label: 'stale repo URL github.com/judexlabs/inquest-mcp',
+    regex: /github\.com\/judexlabs\/inquest-mcp\b/i,
   },
   {
     label: ['@judexlabs', 'inquest'].join('/'),
@@ -343,7 +344,7 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
     'https://docket.judexlabs.com',
     'https://github.com/judexlabs/docket',
     'https://github.com/judexlabs/remand',
-    'https://github.com/judexlabs/inquest-mcp',
+    'https://github.com/judexlabs/inquest',
     'https://rubric.judexlabs.com',
     'https://github.com/judexlabs/rubric',
     'https://github.com/judexlabs/website',
