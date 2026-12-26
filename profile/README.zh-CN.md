@@ -42,6 +42,7 @@ AI 把生成创意、代码与界面的成本压到了地板，却天然把产�
 | `03 · 浏览器实景` | [**Inquest**](https://github.com/judexlabs/inquest) | 实景 DOM 审计公开旗舰仓、开源 MIT `127.0.0.1` 回环 MCP 服务（16 工具）与多客户端插件。 | [安装指南](https://github.com/judexlabs/inquest/blob/release/INSTALL.md) · [官网](https://judexlabs.com/zh-cn/inquest) |
 | `04 · 持续评测` | [`assize`](https://github.com/judexlabs/assize) | 面向 Agent、Skill、MCP、CLI 与 SDK 的受控 `(Driver × SUT)` 消融评测引擎。 | [assize.judexlabs.com](https://assize.judexlabs.com) · [仓库](https://github.com/judexlabs/assize) |
 | `SVG 与动效` | [`miter`](https://github.com/judexlabs/miter) | 现代 SVG 与动效静态/Chrome `getBBox()` 几何审计器、安全自动修复与 MCP 服务。 | [安装指南](https://github.com/judexlabs/miter/blob/release/INSTALL.md) · [仓库](https://github.com/judexlabs/miter) |
+| `2D/3D 制片` | [`rostra`](https://github.com/judexlabs/rostra) | Agent 优先的本地 2D/3D 确定性制片、参数化建模、18 条连续性门禁、5 通道 Control Pack 与 MCP 服务。 | [安装指南](https://github.com/judexlabs/rostra/blob/release/INSTALL.md) · [仓库](https://github.com/judexlabs/rostra) |
 | `UI 组件库` | [`rubric`](https://github.com/judexlabs/rubric) | 基于 Base UI、Motion、Tailwind CSS v4 与 OKLCH 令牌的独立 React 19 UI 注册表（`@rubric`）。 | [rubric.judexlabs.com](https://rubric.judexlabs.com) · [仓库](https://github.com/judexlabs/rubric) |
 | `基础底座` | [`website`](https://github.com/judexlabs/website) | 统一官网、中英双语文档门户、规则规范、MCP 指南与面向 Agent 的 `/llms.txt`。 | [中文文档](https://judexlabs.com/zh-cn/docs) · [`llms.txt`](https://judexlabs.com/llms.txt) · [仓库](https://github.com/judexlabs/website) |
 
