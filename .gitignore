@@ -1,0 +1,8 @@
+# Local worktrees & agent scratch/design docs
+.worktrees/
+.superpowers/
+docs/superpowers/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
