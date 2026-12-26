@@ -43,7 +43,7 @@ AI 把生成创意、代码与界面的成本压到了地板，却天然把产�
 
 - **阶段 1 · 软件与数字产品（当前）**：通过三道专注的关口覆盖完整建造闭环：
   - **`01 · 写代码前` — [Docket](https://github.com/judexlabs/docket)**：基于可署名外部证物、致命证伪条件与公开 Kill Log 的产品与假设评审。
-  - **`02 · 交付门禁` — [Remand](https://github.com/judexlabs/remand)**：面向 Agent 优先的验证门禁，包裹原生 Linter、Formatter 与测试器，叠加凭证与单向熵棘轮。
+  - **`02 · 交付门禁` — [Remand](https://github.com/judexlabs/remand)**：独立运行的 Agent 优先静态校验与格式化门禁，内置托管工具链、Tree-sitter 防作弊守卫与单向熵棘轮。
   - **`03 · 浏览器实景` — Inquest（[`inquest-mcp`](https://github.com/judexlabs/inquest-mcp)）**：实景 DOM 勘验、视觉秩序、反 AI 塑料感、设计规范防漂移与 SEO/GEO 验证。
 - **阶段 2 · 开放标准与组织规模化**：打通跨产品标准与开放生态，拓展 **Pro / Cloud / Team** 能力，提供独立对抗式评审、托管验证与团队质量基线。
 - **阶段 3 · 跨领域与端到端跃迁**：从软件延伸至**设计、内容、研究等一切易因 AI 廉价生成而泛滥平庸的严肃创作领域**；并从下游质检演进至**天生自带 Judex 高品味标尺的端到端创作工作台**。

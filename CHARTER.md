@@ -43,7 +43,7 @@ Become the **de facto standard for quality and taste infrastructure** across the
 
 - **Stage 1 — Software & Digital Products (Now):** Cover the full builder loop with three focused gates:
   - **`01 · Before Code` — [Docket](https://github.com/judexlabs/docket):** Rigorous product and assumption review via attributed exhibits, kill criteria, and a public Kill Log.
-  - **`02 · At the Gate` — [Remand](https://github.com/judexlabs/remand):** Agent-first verification gate wrapping native linters, formatters, and tests with receipts and unidirectional entropy ratchets.
+  - **`02 · At the Gate` — [Remand](https://github.com/judexlabs/remand):** Standalone agent-first static lint, format, and integrity gate with managed toolchains, Tree-sitter anti-cheat guards, and unidirectional entropy ratchets.
   - **`03 · In the Browser` — Inquest ([`inquest-mcp`](https://github.com/judexlabs/inquest-mcp)):** Live-DOM inspection, visual order, anti-slop checks, design-spec drift guards, and SEO/GEO verification.
 - **Stage 2 — Open Standards & Team Scale:** Connect workflows across products and expand **Pro / Cloud / Team** offerings for independent adversarial review, hosted verification, and team quality baselines.
 - **Stage 3 — Cross-Domain & End-to-End Creation:** Expand beyond software into **design, content, research, and every serious creative domain** vulnerable to cheap AI mediocrity — evolving from downstream inspection into **end-to-end creation workbenches with Judex standards built in from the start**.

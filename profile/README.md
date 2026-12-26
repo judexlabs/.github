@@ -36,7 +36,7 @@ AI collapsed the cost of generating ideas, code, and interfaces — while natura
 | Stage | Project | Role | Links |
 | :--- | :--- | :--- | :--- |
 | `01 · Before Code` | [`docket`](https://github.com/judexlabs/docket) | Evidence docket for falsifying ideas with attributed exhibits, kill criteria, and a public Kill Log. | [docket.judexlabs.com](https://docket.judexlabs.com) · [Repo](https://github.com/judexlabs/docket) |
-| `02 · At the Gate` | [`remand`](https://github.com/judexlabs/remand) | Agent-first verification gate wrapping native linters, formatters, and tests with receipts and ratchets. | [Repo](https://github.com/judexlabs/remand) |
+| `02 · At the Gate` | [`remand`](https://github.com/judexlabs/remand) | Standalone agent-first static lint, format, and integrity gate with managed tools, guards, and ratchets. | [Repo](https://github.com/judexlabs/remand) |
 | `03 · In the Browser` | [**Inquest** (`inquest-mcp`)](https://github.com/judexlabs/inquest-mcp) | Loopback `127.0.0.1` MCP server and Chrome audit workflow for zero-token live-DOM verification. | [Install](https://github.com/judexlabs/inquest-mcp/blob/release/INSTALL.md) · [Website](https://judexlabs.com) |
 | `Foundation` | [`website`](https://github.com/judexlabs/website) | Unified site, bilingual documentation portal, rule specs, MCP guides, and agent-ready `/llms.txt`. | [Docs](https://judexlabs.com/docs) · [`llms.txt`](https://judexlabs.com/llms.txt) · [Repo](https://github.com/judexlabs/website) |
 

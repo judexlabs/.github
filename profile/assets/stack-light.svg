@@ -118,9 +118,9 @@
     <text x="448" y="181" fill="#D93829" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.7">02 &#183; AT THE GATE</text>
     <text x="752" y="181" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="0.8" text-anchor="end">VERIFY</text>
     <text x="448" y="214" fill="#14151A" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Remand</text>
-    <text x="448" y="238" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Gate code with receipts &amp; ratchets.</text>
+    <text x="448" y="238" fill="#4F5360" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Lint, format &amp; guard with ratchets.</text>
     <line x1="448" y1="256" x2="752" y2="256" stroke="#E3E2DD" stroke-width="1"/>
-    <text x="448" y="277" fill="#4F5360" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Diff &#8594; Native Checks &#183; Receipts</text>
+    <text x="448" y="277" fill="#4F5360" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">Diff &#8594; Managed Lint &#183; Guards</text>
     <text x="448" y="297" fill="#696E7B" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5">Rust CLI &#183; Lint &#183; MCP  |  MIT</text>
   </g>
 
