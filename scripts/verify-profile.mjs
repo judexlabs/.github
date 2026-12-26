@@ -349,6 +349,7 @@ for (const relPath of ['profile/README.md', 'profile/README.zh-CN.md']) {
     'https://github.com/judexlabs/inquest',
     'https://assize.judexlabs.com',
     'https://github.com/judexlabs/assize',
+    'https://miter.judexlabs.com',
     'https://github.com/judexlabs/miter',
     'https://rostra.judexlabs.com',
     'https://github.com/judexlabs/rostra',
