@@ -1,4 +1,22 @@
-# Judex Labs `.github`
+<div align="center">
+  <a href="https://judexlabs.com">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/brand/judex-mark-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/judexlabs/.github/release/brand/judex-mark-light.svg" />
+      <img alt="Judex Labs" src="https://raw.githubusercontent.com/judexlabs/.github/release/brand/judex-mark-light.svg" width="48" height="48" />
+    </picture>
+  </a>
+  <h1>Judex Labs <code>.github</code></h1>
+  <p><strong>Public organization profile, bilingual charter, <code>06B</code> Meridian Split brand kit, and community health defaults.</strong></p>
+  <p>
+    <a href="https://github.com/judexlabs">Org Profile</a> &#183;
+    <a href="./CHARTER.md">Charter (EN)</a> &#183;
+    <a href="./CHARTER.zh-CN.md">组织宪章 (ZH)</a> &#183;
+    <a href="./brand/README.md">Brand Kit</a> &#183;
+    <a href="https://judexlabs.com">judexlabs.com</a> &#183;
+    <a href="https://github.com/orgs/judexlabs/discussions">Discussions</a>
+  </p>
+</div>
 
 This repository hosts the public organization profile, dual-theme brand visuals, and shared community health defaults for **[Judex Labs](https://github.com/judexlabs)**.
 
@@ -14,7 +32,7 @@ This repository hosts the public organization profile, dual-theme brand visuals,
 
 ## Verification
 
-Prerequisites: Node.js `>=22.18.0`.
+Prerequisites: **Node.js `>=22.18.0`**.
 
 ```bash
 node scripts/verify-profile.mjs
@@ -23,4 +41,16 @@ node scripts/verify-profile.mjs
 ## Licensing & Trademarks
 
 - Repository templates and verification scripts are licensed under [MIT](./LICENSE).
-- "Judex", "Judex Labs", and the `06B` Meridian Split visual marks under `profile/assets/` and `brand/` are reserved trademarks and brand assets; see [NOTICE](./NOTICE).
+- &ldquo;Judex&rdquo;, &ldquo;Judex Labs&rdquo;, and the `06B` Meridian Split visual marks under `profile/assets/` and `brand/` are reserved trademarks and brand assets; see [NOTICE](./NOTICE).
+
+---
+
+<p align="center">
+  <strong>Judex Labs Ecosystem:</strong>
+  <a href="https://judexlabs.com">judexlabs.com</a> &#183;
+  <a href="https://github.com/judexlabs/docket">docket</a> &#183;
+  <a href="https://github.com/judexlabs/remand">remand</a> &#183;
+  <a href="https://github.com/judexlabs/inquest-mcp">inquest-mcp</a> &#183;
+  <a href="https://github.com/judexlabs/rubric">rubric</a> &#183;
+  <a href="https://github.com/judexlabs/website">website</a>
+</p>
